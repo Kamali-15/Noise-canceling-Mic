@@ -1,0 +1,1 @@
+Whisper base (OpenAI, MIT licence), converted on 5 Dec 2026 from openai/whisper-base to CTranslate2 int8 for faster-whisper (ct2 4.8.3). Transcripts matched the float16 version on all 10 test clips.
